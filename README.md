@@ -30,7 +30,7 @@ Terraform atom module that provisions a single **AWS WAFv2 Regex Pattern Set** (
 
 ```hcl
 module "regex_pattern_set" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-wafv2-regex-pattern-set-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-wafv2-regex-pattern-set-aws.git?ref=v1.1.2"
 
   # tf-label naming context
   namespace = "eg"
